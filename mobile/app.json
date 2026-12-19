@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "StoryVerse",
+    "slug": "storyverse",
+    "scheme": "storyverse",
+    "version": "1.0.0",
+    "platforms": ["android"],
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#101014",
+    "icon": "./assets/icon.png",
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-iap",
+      "@react-native-google-signin/google-signin",
+      ["expo-splash-screen", {"image": "./assets/splash.png", "imageWidth": 300, "backgroundColor": "#101014"}],
+      ["expo-image-picker", {"microphonePermission": false}],
+      ["expo-notifications", {"defaultChannel": "stories", "color": "#7C3AED"}]
+    ],
+    "android": {
+      "package": "com.storyverse.android",
+      "softwareKeyboardLayoutMode": "resize",
+      "predictiveBackGestureEnabled": true,
+      "adaptiveIcon": {"foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#20172F"}
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "storyverse",
+  "private": true,
+  "workspaces": [
+    "mobile",
+    "backend"
+  ],
+  "scripts": {
+    "start": "npm run db:check && node scripts/start.mjs",
+    "db:check": "npm run db:check -w backend",
+    "typecheck": "npm run typecheck --workspaces",
+    "api": "npm run dev -w backend",
+    "ai:local": "node scripts/local-ai.mjs",
+    "android": "node mobile/scripts/android.mjs",
+    "mobile:check": "npm run db:check && node scripts/mobile-check.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

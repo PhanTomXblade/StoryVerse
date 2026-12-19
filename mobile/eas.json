@@ -1,0 +1,21 @@
+{
+  "cli": { "appVersionSource": "remote" },
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "android": { "buildType": "apk" },
+      "environment": "preview"
+    },
+    "standalone": {
+      "extends": "preview",
+      "environment": "production",
+      "env": { "APP_VARIANT": "standalone" }
+    },
+    "production": {
+      "autoIncrement": true,
+      "android": { "buildType": "app-bundle" },
+      "environment": "production",
+      "env": { "APP_VARIANT": "standalone" }
+    }
+  }
+}
